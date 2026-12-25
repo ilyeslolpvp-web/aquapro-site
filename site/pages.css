@@ -260,3 +260,10 @@ footer .wrap{padding-block:22px;display:grid;gap:4px}
 .links a{display:inline-block;padding:11px 16px;border:1.5px solid var(--line);border-radius:8px;background:var(--panel);font-weight:600;text-decoration:none}
 .links a:hover{border-color:var(--orange)}
 .page .prices:not(.all) .price:nth-child(n){display:flex}
+.lk+.lk{margin-top:24px}
+.lk h3{margin-bottom:12px}
+.svc h3 a{text-decoration:none}
+.svc h3 a:hover{text-decoration:underline}
+.art{gap:16px}
+.art h2{font-size:clamp(22px,3vw,27px);margin-top:14px}
+.welcome a.plain{background:none;color:inherit;padding:0;font-weight:600;text-decoration:underline;white-space:normal}
