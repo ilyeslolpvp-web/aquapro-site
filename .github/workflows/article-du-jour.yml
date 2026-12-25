@@ -1,0 +1,21 @@
+name: Article du jour
+on:
+  schedule:
+    - cron: "17 7 * * *"   # tous les matins, vers 8h-9h à Paris
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: article-du-jour
+jobs:
+  publier:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 outils/publier.py
+      - run: |
+          git add -A
+          if git diff --cached --quiet; then echo "Rien à publier"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Article du jour"
+          git push

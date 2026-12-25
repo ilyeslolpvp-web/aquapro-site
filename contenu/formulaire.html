@@ -1,0 +1,42 @@
+<form class="qform" id="devis-form" name="devis" method="POST" data-netlify="true" netlify-honeypot="site-web" novalidate>
+        <input type="hidden" name="form-name" value="devis">
+        <p class="hp"><label for="site-web">Ne pas remplir</label><input id="site-web" name="site-web" tabindex="-1" autocomplete="off"></p>
+
+        <fieldset class="seg">
+          <legend>Vous êtes</legend>
+          <label><input type="radio" name="client" id="c-part" value="Particulier" checked><span>Particulier</span></label>
+          <label><input type="radio" name="client" id="c-pro" value="Professionnel"><span>Professionnel</span></label>
+        </fieldset>
+
+        <div class="row2">
+          <div class="f"><label for="q-nom">Nom<span class="req">*</span></label><input id="q-nom" name="nom" autocomplete="name" required></div>
+          <div class="f"><label for="q-tel">Téléphone<span class="req">*</span></label><input id="q-tel" name="telephone" type="tel" autocomplete="tel" inputmode="tel" required></div>
+        </div>
+        <div class="f" id="f-societe" hidden><label for="q-societe">Société</label><input id="q-societe" name="societe" autocomplete="organization"></div>
+        <div class="row2">
+          <div class="f"><label for="q-ville">Ville ou code postal<span class="req">*</span></label><input id="q-ville" name="ville" autocomplete="address-level2" required></div>
+          <div class="f"><label for="q-type">Type de besoin</label>
+            <select id="q-type" name="besoin">
+              <option>Fuite d'eau</option>
+              <option>WC ou canalisation bouchés</option>
+              <option>Chauffe-eau</option>
+              <option>Robinet, évier, lavabo</option>
+              <option>WC, chasse d'eau</option>
+              <option>Installation ou rénovation</option>
+              <option>Chantier professionnel</option>
+              <option>Autre</option>
+            </select>
+          </div>
+        </div>
+        <fieldset class="seg">
+          <legend>C'est pour quand ?</legend>
+          <label><input type="radio" name="delai" id="d-urg" value="Urgent (aujourd'hui)"><span>Urgent</span></label>
+          <label><input type="radio" name="delai" id="d-sem" value="Cette semaine" checked><span>Cette semaine</span></label>
+          <label><input type="radio" name="delai" id="d-pas" value="Pas pressé"><span>Pas pressé</span></label>
+        </fieldset>
+        <div class="f"><label for="q-msg">Votre problème<span class="req">*</span></label><textarea id="q-msg" name="message" rows="4" required placeholder="Ex. : fuite sous l'évier de la cuisine depuis hier, le meuble est mouillé."></textarea></div>
+
+        <p class="err" id="q-err" hidden>Merci de remplir votre nom, votre téléphone, votre ville et votre problème.</p>
+        <button class="send" type="submit">Envoyer ma demande</button>
+        <p class="fine">Vos informations servent uniquement à vous recontacter pour ce devis.</p>
+      </form>

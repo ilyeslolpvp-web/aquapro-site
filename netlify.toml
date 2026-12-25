@@ -1,4 +1,4 @@
-# Site statique : aucun build, Netlify publie le dossier tel quel.
+# Netlify publie seulement le dossier "site".
 [build]
-  publish = "."
+  publish = "site"
   command = ""
