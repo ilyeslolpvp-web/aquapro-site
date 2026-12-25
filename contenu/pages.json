@@ -67,7 +67,17 @@
     "Je vous l'indique, avec ce que j'ai constaté. Vous pouvez ensuite voir avec lui, votre assurance ou le syndic."
    ]
   ],
-  "grp": "service"
+  "grp": "service",
+  "plus": [
+   [
+    "Comment je cherche une fuite",
+    "<p>Je commence toujours par le compteur : il dit s'il y a vraiment une fuite, et si elle est petite ou grosse. Ensuite, je ferme les arrivées une par une, WC, chauffe-eau, cuisine, salle de bain, pour savoir quelle partie de l'installation perd de l'eau.</p><p>Puis je regarde ce qui se voit : raccords, joints de douche, siphons, évacuations, dessous de baignoire. Une fuite d'<b>arrivée d'eau</b> coule tout le temps. Une fuite d'<b>évacuation</b> n'apparaît que lorsqu'on utilise la douche ou l'évier. C'est souvent ce détail qui donne la réponse.</p><p>Je n'ouvre un mur ou un coffrage que si les autres vérifications ne suffisent pas, et seulement avec votre accord.</p>"
+   ],
+   [
+    "Les fuites les plus fréquentes à Paris",
+    "<ul><li><b>Le joint de douche ou de baignoire</b> qui laisse passer l'eau chez le voisin du dessous.</li><li><b>Le raccord entre deux métaux</b>, cuivre et acier par exemple, rongé avec le temps.</li><li><b>Le vieux tuyau en plomb</b> qui se perce à l'endroit d'un coude ou d'une soudure.</li><li><b>La chasse d'eau</b>, première cause d'une facture qui grimpe sans trace d'humidité.</li></ul><p>Vous avez déjà une tache au plafond ? Lisez aussi la page <a href=\"/degat-des-eaux-paris/\">dégât des eaux</a> : l'ordre des démarches compte pour l'assurance.</p>"
+   ]
+  ]
  },
  {
   "slug": "plombier-urgence-paris",
@@ -134,7 +144,17 @@
     "Oui. Pour un dépannage, le professionnel doit vous remettre un devis avant de commencer, quel que soit le montant."
    ]
   ],
-  "grp": "service"
+  "grp": "service",
+  "plus": [
+   [
+    "Ce que je répare en urgence",
+    "<p>De nuit comme de jour, le but est le même : arrêter l'eau, vous rendre un logement utilisable, et ne pas vous vendre des travaux inutiles à 3 heures du matin.</p><ul><li><a href=\"/recherche-de-fuite/\">Fuite d'eau</a> sur un tuyau, un raccord ou un robinet d'arrêt ;</li><li><a href=\"/debouchage-canalisation-paris/\">WC ou canalisation bouchés</a> qui débordent ;</li><li><a href=\"/chauffe-eau-paris/\">Chauffe-eau</a> qui fuit ou ne chauffe plus ;</li><li><a href=\"/degat-des-eaux-paris/\">Dégât des eaux</a> venant de chez vous ou du voisin.</li></ul><p>Si une pièce manque la nuit, je mets l'installation en sécurité, puis je reviens finir en journée. Vous le savez avant que je commence.</p>"
+   ],
+   [
+    "Bien choisir son plombier dans l'urgence",
+    "<p>Le stress fait accepter n'importe quoi. Avant de dire oui, demandez trois choses au téléphone : le nom et le SIRET de l'entreprise, le prix de départ avec la majoration, et ce que vous payez si rien n'est réparé.</p><p>Sur place, ne signez que si le devis est détaillé. Vous pouvez refuser, même si le plombier s'est déplacé. Mes prix sont sur la page <a href=\"/tarif-plombier-paris/\">tarifs</a>, et ils sont les mêmes au téléphone et chez vous.</p>"
+   ]
+  ]
  },
  {
   "slug": "debouchage-canalisation-paris",
@@ -193,7 +213,17 @@
     "Non, dans la grande majorité des cas. Si le tuyau est cassé ou écrasé, je vous l'explique et vous décidez de la suite sur devis."
    ]
   ],
-  "grp": "service"
+  "grp": "service",
+  "plus": [
+   [
+    "Ma méthode pour déboucher",
+    "<p>Je commence par la solution la plus simple, et je ne monte en puissance que si c'est nécessaire :</p><ol><li><b>Démonter et nettoyer le siphon</b> de l'évier ou du lavabo. Beaucoup de bouchons s'arrêtent là.</li><li><b>La pompe ou la ventouse professionnelle</b>, plus puissante qu'un modèle du commerce.</li><li><b>Le furet</b>, un câble qui tourne dans le tuyau pour percer et ramener le bouchon.</li></ol><p>À la fin, je fais couler beaucoup d'eau pour vérifier que l'évacuation est libre, et pas juste percée d'un petit trou qui se rebouchera dans une semaine.</p>"
+   ],
+   [
+    "Évier, douche ou WC : pas le même bouchon",
+    "<p><b>Évier de cuisine :</b> de la graisse durcie et des restes d'aliments. L'eau descend de moins en moins vite pendant des semaines avant de s'arrêter.</p><p><b>Douche et baignoire :</b> des cheveux collés par le savon, tout près de la bonde.</p><p><b>WC :</b> lingettes, trop de papier, ou un objet tombé dedans. Si le WC reste propre mais coule sans arrêt, ce n'est pas un bouchon : voyez la page <a href=\"/wc-chasse-d-eau-paris/\">chasse d'eau</a>.</p><p>Dans les immeubles anciens, les évacuations en fonte sont rugueuses à l'intérieur et accrochent plus facilement. Un entretien régulier évite les mauvaises surprises.</p>"
+   ]
+  ]
  },
  {
   "slug": "chauffe-eau-paris",
@@ -252,7 +282,17 @@
     "Non, le prix de départ correspond à la pose. Le ballon et les pièces sont ajoutés sur le devis, avant de commencer."
    ]
   ],
-  "grp": "service"
+  "grp": "service",
+  "plus": [
+   [
+    "Remplacer un chauffe-eau : les étapes",
+    "<ol><li>Je coupe le courant et l'eau, puis je vide l'ancien ballon. Selon la taille, ça peut prendre une heure ou plus.</li><li>Je dépose le ballon et je contrôle le mur, les fixations et les tuyaux.</li><li>Je pose le nouveau, avec un <b>groupe de sécurité neuf</b> : on ne remet jamais l'ancien.</li><li>Je remplis, je vérifie les raccords, puis je rebranche.</li></ol><p>Comptez en général une demi-journée. L'eau chaude revient quelques heures après la mise en route, le temps que le ballon chauffe.</p>"
+   ],
+   [
+    "Limiter le calcaire et la consommation",
+    "<p>L'eau est dure à Paris et dans une grande partie de l'Île-de-France. Le calcaire se dépose sur la résistance, qui chauffe moins bien et consomme plus.</p><ul><li>Réglez le thermostat entre 55 et 60&nbsp;°C.</li><li>Manœuvrez la vanne du groupe de sécurité une fois par mois.</li><li>Faites contrôler le ballon si l'eau chauffe moins ou si vous entendez des craquements.</li></ul><p>Votre ballon coule par le bas ? Regardez d'abord si l'eau vient du <b>groupe de sécurité</b>, le petit robinet en dessous, ou de la cuve elle-même. Le premier se change, la seconde non.</p>"
+   ]
+  ]
  },
  {
   "slug": "wc-chasse-d-eau-paris",
@@ -315,7 +355,17 @@
     "En général oui : les joints et les flotteurs font partie de l'entretien courant. Le remplacement d'un WC vétuste revient au propriétaire."
    ]
   ],
-  "grp": "service"
+  "grp": "service",
+  "plus": [
+   [
+    "Poser ou remplacer un WC",
+    "<p>Avant la pose, je vérifie trois choses : la sortie d'évacuation, au sol ou au mur, son diamètre, et l'arrivée d'eau. C'est ce qui décide du modèle possible, bien plus que la forme de la cuvette.</p><p>Je dépose l'ancien WC, je remplace le joint de sortie et le robinet d'arrêt s'il est fatigué, je fixe le nouveau et je teste plusieurs chasses. L'ancienne fixation au sol est souvent rouillée : je la refais plutôt que de revisser dans un trou abîmé.</p>"
+   ],
+   [
+    "Économiser l'eau aux toilettes",
+    "<p>Les vieilles chasses utilisent souvent 9 litres ou plus à chaque fois. Un mécanisme à double commande permet d'envoyer environ 3 ou 6 litres selon le besoin. Sur beaucoup de réservoirs, on peut changer seulement le mécanisme, sans remplacer le WC.</p><p>Et si votre facture a augmenté d'un coup, commencez par là : une chasse qui coule est la fuite la plus courante. Le test est expliqué plus haut, et la page <a href=\"/recherche-de-fuite/\">recherche de fuite</a> vous aide si le problème vient d'ailleurs.</p><p>Le WC est bouché et l'eau remonte ? Allez plutôt voir la page <a href=\"/debouchage-canalisation-paris/\">débouchage</a>.</p>"
+   ]
+  ]
  },
  {
   "slug": "robinetterie-paris",
@@ -378,7 +428,17 @@
     "Dévissez le petit filtre au bout du bec : il est souvent bouché par le calcaire. Laissez-le tremper dans du vinaigre blanc."
    ]
   ],
-  "grp": "service"
+  "grp": "service",
+  "plus": [
+   [
+    "Choisir un robinet qui dure",
+    "<ul><li><b>La cartouche :</b> prenez une marque dont on trouve les pièces. Un joint à quelques euros évite de tout racheter dans cinq ans.</li><li><b>Le corps :</b> le laiton est plus solide que le zamak ou le plastique.</li><li><b>La hauteur :</b> un bec trop haut éclabousse dans un petit lavabo, trop bas on ne passe pas une casserole.</li><li><b>Le thermostatique</b> dans la douche : la température reste stable, c'est plus sûr avec des enfants.</li></ul><p>Envoyez-moi la photo ou le lien du modèle avant d'acheter, je vous dis s'il va sur votre installation.</p>"
+   ],
+   [
+    "Raccorder une machine à laver",
+    "<p>Il faut une arrivée d'eau froide avec son robinet, et une évacuation à la bonne hauteur, entre 60 et 90 centimètres du sol dans la plupart des cas. Trop basse, la machine se vide toute seule. Trop haute, elle peine à évacuer.</p><p>S'il n'y a pas d'arrivée à côté, je peux créer une dérivation en cuivre ou en multicouche. Pour une cuisine, on raccorde souvent le lave-vaisselle sous l'évier, avec un siphon prévu pour.</p><p>Vos tuyaux sont anciens ? Voyez la page <a href=\"/tuyauterie-cuivre-plomb-paris/\">tuyaux plomb et cuivre</a> : le raccord dépend du matériau.</p>"
+   ]
+  ]
  },
  {
   "slug": "tuyauterie-cuivre-plomb-paris",
@@ -437,7 +497,17 @@
     "Ça dépend de la longueur et de l'accès. Je me déplace ou je regarde vos photos, puis je vous fais un devis gratuit."
    ]
   ],
-  "grp": "service"
+  "grp": "service",
+  "plus": [
+   [
+    "Souder, sertir ou visser ?",
+    "<p><b>La soudure</b> est la méthode classique sur le cuivre. Le résultat est fin, discret et durable, mais il faut une flamme : je protège les murs et je vide le tuyau avant.</p><p><b>Le raccord à visser</b> est utile là où on ne peut pas chauffer, près d'un meuble ou d'un mur fragile. Il doit rester accessible.</p><p><b>Le multicouche et le PER</b> se posent vite et passent dans les gaines. C'est pratique pour refaire l'alimentation d'une cuisine ou d'une salle de bain sans ouvrir tous les murs.</p><p>Je vous propose la solution qui convient à l'endroit, pas la même partout.</p>"
+   ],
+   [
+    "Remplacer le plomb : comment ça se passe",
+    "<p>Je repère d'abord le trajet des tuyaux, depuis l'arrivée dans le logement jusqu'aux robinets. Une partie est souvent cachée derrière un coffrage ou sous l'évier.</p><p>Ensuite, on choisit ensemble : tout remplacer, ou commencer par l'eau de la cuisine. L'eau est coupée pendant les travaux, et je vous dis à l'avance combien de temps.</p><p>Pensez à demander au syndic en quoi est faite la <b>colonne de l'immeuble</b> : si elle est aussi en plomb, le remplacement chez vous ne règle qu'une partie du problème.</p>"
+   ]
+  ]
  },
  {
   "slug": "degat-des-eaux-paris",
@@ -496,7 +566,17 @@
     "Quand le mur est sec, ce qui peut prendre plusieurs semaines. Sinon, la peinture cloque à nouveau."
    ]
   ],
-  "grp": "service"
+  "grp": "service",
+  "plus": [
+   [
+    "Ce que je note pour votre assurance",
+    "<p>Une assurance a besoin de faits simples. Sur ma facture, j'indique :</p><ul><li>l'adresse et la pièce où se trouve la fuite ;</li><li>l'origine constatée : tuyau d'arrivée, évacuation, joint, appareil ;</li><li>la date et la réparation faite, ou ce qu'il reste à faire ;</li><li>si la fuite semble venir d'une partie privée ou commune.</li></ul><p>Je ne décide pas qui est responsable : c'est le rôle des assurances. Mais avec une origine claire, le dossier avance plus vite.</p>"
+   ],
+   [
+    "Fuite active ou ancienne ?",
+    "<p>Une auréole jaune et sèche peut venir d'une fuite déjà réparée. Une tache foncée, froide ou qui s'agrandit indique que l'eau coule encore. Tracez son contour au crayon avec la date : le lendemain, vous saurez.</p><p>Si le plafond gonfle ou se déforme, éloignez-vous et ne restez pas dessous : l'eau accumulée est lourde. Coupez le courant de la pièce si vous pouvez le faire au sec.</p><p>L'eau n'arrive que lorsque le voisin prend sa douche ? C'est sans doute une évacuation ou un joint. Notez l'heure, ça m'aide beaucoup pour la <a href=\"/recherche-de-fuite/\">recherche de fuite</a>.</p>"
+   ]
+  ]
  },
  {
   "slug": "tarif-plombier-paris",
@@ -587,7 +667,17 @@
     "C'est pour votre première intervention, une fois par client. Dites-le simplement au téléphone."
    ]
   ],
-  "grp": "service"
+  "grp": "service",
+  "plus": [
+   [
+    "Exemples de prix, majoration comprise",
+    "<ul><li><b>Évier bouché un mardi soir :</b> à partir de 79&nbsp;€. Pas de majoration le soir en semaine.</li><li><b>WC bouché un dimanche :</b> à partir de 89&nbsp;€ + 15&nbsp;%, soit environ 102&nbsp;€.</li><li><b>Fuite simple à 2 h du matin :</b> à partir de 89&nbsp;€ + 25&nbsp;%, soit environ 111&nbsp;€.</li></ul><p>Avec les -10&nbsp;% de la première intervention, ces prix baissent encore. Les pièces s'ajoutent, et elles sont écrites sur le devis.</p>"
+   ],
+   [
+    "Comment payer moins cher un plombier",
+    "<ul><li><b>Envoyez des photos</b> avant la visite : j'arrive avec la bonne pièce.</li><li><b>Regroupez</b> les petites réparations : un robinet qui goutte et une chasse qui coule, c'est un seul déplacement.</li><li><b>Coupez l'eau et attendez le matin</b> si rien ne presse : vous évitez la majoration de nuit.</li><li><b>Entretenez</b> : un groupe de sécurité manœuvré chaque mois et une bonde nettoyée coûtent zéro euro.</li></ul><p>Vous voulez comparer avec un autre devis ? Vérifiez surtout si le déplacement et la main-d'œuvre sont compris dans les deux.</p>"
+   ]
+  ]
  },
  {
   "slug": "plombier-pierrefitte-sur-seine",
@@ -651,7 +741,17 @@
     "En général, le petit entretien (joints, débouchage) est pour le locataire, et le remplacement d'un équipement usé pour le propriétaire. En cas de doute, prévenez votre propriétaire ou votre agence avant les travaux."
    ]
   ],
-  "grp": "ville"
+  "grp": "ville",
+  "plus": [
+   [
+    "Pavillon ou appartement : ce que je rencontre à Pierrefitte",
+    "<p><b>En pavillon</b>, je vois surtout des chauffe-eau entartrés, des robinets extérieurs abîmés par le gel et des canalisations de jardin ou de cave qui fuient sans qu'on s'en rende compte. Le compteur est le meilleur témoin : s'il tourne la nuit, il y a une fuite.</p><p><b>En appartement</b>, ce sont plutôt les évacuations bouchées, les joints de douche et les robinets d'arrêt bloqués. Dans ce cas, il faut aussi savoir ce qui dépend de vous et ce qui dépend de la copropriété.</p>"
+   ],
+   [
+    "Mes services à Pierrefitte et autour",
+    "<p>Je m'occupe du <a href=\"/debouchage-canalisation-paris/\">débouchage</a>, de la <a href=\"/recherche-de-fuite/\">recherche de fuite</a>, du <a href=\"/chauffe-eau-paris/\">chauffe-eau</a>, des <a href=\"/wc-chasse-d-eau-paris/\">WC</a> et de la <a href=\"/robinetterie-paris/\">robinetterie</a>. Pour une panne la nuit ou le week-end, regardez la page <a href=\"/plombier-urgence-paris/\">urgence</a>.</p><p>Comme je suis sur place, je peux aussi passer voir un problème avant de vous donner un prix. Si vous ne faites pas les travaux, seul le diagnostic est facturé.</p>"
+   ]
+  ]
  },
  {
   "slug": "plombier-saint-denis",
@@ -715,7 +815,17 @@
     "Oui, 24h/24. Entre minuit et 7&nbsp;h, le prix est majoré de 25&nbsp;%, et je vous l'annonce avant de venir."
    ]
   ],
-  "grp": "ville"
+  "grp": "ville",
+  "plus": [
+   [
+    "Propriétaires, locataires, gérants : qui m'appelle ?",
+    "<p><b>Vous êtes locataire :</b> prévenez votre propriétaire ou l'agence avant une grosse réparation. Pour une fuite qui coule, faites-la arrêter tout de suite et gardez la facture.</p><p><b>Vous êtes propriétaire bailleur :</b> je peux passer chez votre locataire, vous envoyer des photos et attendre votre accord avant de réparer.</p><p><b>Vous tenez un commerce :</b> un évier ou un WC en panne bloque le travail. Dites-moi vos horaires d'ouverture, je m'organise pour gêner le moins possible.</p>"
+   ],
+   [
+    "Où j'interviens à Saint-Denis",
+    "<p>J'interviens dans toute la commune : centre-ville, Plaine, Franc-Moisin, Floréal, Pleyel, et bien sûr Pierrefitte, qui en fait partie depuis 2025. Je couvre aussi Stains, Villetaneuse, Épinay-sur-Seine, L'Île-Saint-Denis, Saint-Ouen, Aubervilliers et La Courneuve.</p><p>Pour gagner du temps, donnez-moi l'étage, le code d'entrée et l'endroit où l'on peut se garer. Une photo de la panne sur WhatsApp aide aussi beaucoup.</p><p>Voir aussi : <a href=\"/degat-des-eaux-paris/\">dégât des eaux</a> et <a href=\"/debouchage-canalisation-paris/\">débouchage</a>.</p>"
+   ]
+  ]
  },
  {
   "slug": "plombier-sarcelles",
@@ -779,7 +889,17 @@
     "Oui, par WhatsApp ou SMS au 07 49 83 67 82. Une photo de l'étiquette du chauffe-eau m'aide à venir avec le bon matériel."
    ]
   ],
-  "grp": "ville"
+  "grp": "ville",
+  "plus": [
+   [
+    "Pas assez de pression ? Les causes à vérifier",
+    "<p>C'est une question fréquente, en maison comme en étage. Dans l'ordre :</p><ol><li><b>Un seul robinet est faible :</b> le filtre au bout du bec est bouché par le calcaire.</li><li><b>Seule l'eau chaude est faible :</b> le problème est du côté du chauffe-eau ou de son groupe de sécurité.</li><li><b>Tout le logement est faible :</b> robinet d'arrivée mal ouvert, réducteur de pression usé, ou vieux tuyaux en acier bouchés par la rouille.</li></ol><p>Si vos voisins ont le même souci, il vient sans doute du réseau ou de l'immeuble.</p>"
+   ],
+   [
+    "Un seul plombier pour toute la maison",
+    "<p>Je m'occupe du <a href=\"/chauffe-eau-paris/\">chauffe-eau</a>, des <a href=\"/debouchage-canalisation-paris/\">canalisations bouchées</a>, des <a href=\"/robinetterie-paris/\">robinets</a>, des <a href=\"/wc-chasse-d-eau-paris/\">WC</a> et de la <a href=\"/recherche-de-fuite/\">recherche de fuite</a>. Profitez d'un passage pour me montrer les petites choses qui traînent : un seul déplacement suffit.</p><p>Avant l'hiver, pensez au robinet du jardin : fermez-le de l'intérieur et laissez-le ouvert dehors pour qu'il se vide. C'est gratuit, et ça évite un tuyau éclaté.</p>"
+   ]
+  ]
  },
  {
   "slug": "plombier-paris",
@@ -843,6 +963,16 @@
     "Pas forcément. On peut commencer par la partie qui fuit, puis prévoir le reste sur devis."
    ]
   ],
-  "grp": "ville"
+  "grp": "ville",
+  "plus": [
+   [
+    "Intervenir dans un immeuble parisien",
+    "<p>Un appartement parisien, ce n'est pas une maison neuve. Le robinet d'arrêt est parfois sur le palier ou à la cave, l'évacuation passe chez le voisin, et la salle de bain a été ajoutée là où il restait de la place.</p><p>Avant de venir, je vous demande donc l'étage, s'il y a un ascenseur, le code et où se trouve l'arrivée d'eau. S'il faut couper la colonne de l'immeuble, il faut prévenir le gardien ou le syndic : je vous explique quoi leur dire.</p>"
+   ],
+   [
+    "Mes services dans tout Paris",
+    "<p>Du 1er au 20e arrondissement : <a href=\"/plombier-urgence-paris/\">urgence de jour et de nuit</a>, <a href=\"/recherche-de-fuite/\">recherche de fuite</a>, <a href=\"/debouchage-canalisation-paris/\">débouchage</a>, <a href=\"/chauffe-eau-paris/\">chauffe-eau</a>, <a href=\"/wc-chasse-d-eau-paris/\">WC</a>, <a href=\"/tuyauterie-cuivre-plomb-paris/\">tuyaux en plomb et en cuivre</a>.</p><p>Je viens de Pierrefitte, au nord de Paris. L'heure de passage dépend de la circulation : je vous la donne honnêtement au téléphone, sans promettre dix minutes à tout le monde. Les prix sont les mêmes dans tous les arrondissements, et vous les trouvez sur la page <a href=\"/tarif-plombier-paris/\">tarifs</a>.</p>"
+   ]
+  ]
  }
 ]
