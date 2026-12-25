@@ -39,6 +39,7 @@ def page(chemin,titre,desc,ld,corps,js='',robots=''):
 <link rel="canonical" href="{url}">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <meta property="og:site_name" content="AquaPro Express 24/7"><meta property="og:title" content="{t}"><meta property="og:description" content="{ds}"><meta property="og:url" content="{url}"><meta property="og:type" content="website"><meta property="og:locale" content="fr_FR"><meta property="og:image" content="{U}/img/partage.jpg"><meta name="twitter:card" content="summary_large_image">
+<meta name="google-site-verification" content="gIo6vLSyLF3xmL3rJkcDPfZC8tDGGzKaDA3JcBPVAKw">
 <meta name="theme-color" content="#0A1F3A">
 <link rel="preload" href="/fonts/sg.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/style.css">
