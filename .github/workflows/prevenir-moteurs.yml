@@ -1,0 +1,15 @@
+name: Prévenir les moteurs
+on:
+  push:
+    branches: [main]
+    paths: ["site/**"]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  indexnow:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sleep 90   # le temps que Netlify mette en ligne
+      - run: python3 outils/indexnow.py
