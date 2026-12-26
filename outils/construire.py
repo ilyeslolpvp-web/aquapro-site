@@ -3,7 +3,7 @@
 import re,json,html,pathlib,shutil
 R=pathlib.Path(__file__).resolve().parent.parent; S=R/'site'; U='https://aquapro-express.fr'; C=R/'contenu'
 lire_=lambda n:(C/n).read_text(encoding='utf-8')
-logo,form=lire_('logo.svg'),lire_('formulaire.html')
+logo,form,compteur=lire_('logo.svg'),lire_('formulaire.html'),lire_('compteur.html')
 P=json.loads(lire_('pages.json')); nav={p['slug']:p['nav'] for p in P}
 MOIS='janvier février mars avril mai juin juillet août septembre octobre novembre décembre'.split()
 def fr(d): y,m,j=map(int,d.split('-')); return f"{'1er' if j==1 else j} {MOIS[m-1]} {y}"
@@ -51,7 +51,7 @@ def page(chemin,titre,desc,ld,corps,js='',robots=''):
 </main>
 <footer><div class="w"><ul>{pied}</ul><p>AquaPro Express 24/7, Ilyes Boughanemi, entrepreneur individuel. 71 rue de Paris, 93380 Pierrefitte-sur-Seine. 07 49 83 67 82. aquapro.express@gmail.com. SIRET 999 839 061 00010. TVA non applicable, art. 293 B du CGI.</p></div></footer>
 <div class="bar">{tel('Appeler')}<a class="wa2" href="{WA}" target="_blank" rel="noopener">WhatsApp</a></div>
-{js}</body></html>
+{compteur}{js}</body></html>
 '''
     d=S/chemin; d.mkdir(parents=True,exist_ok=True); (d/'index.html').write_text(h,encoding='utf-8')
 CTA=f'<div class="cta">{tel(c="tel xl")}<a class="sec" href="/#devis">Devis gratuit</a></div>'
@@ -83,7 +83,7 @@ f.addEventListener('change',function(){$('f-societe').hidden=v('client')!=='Prof
 f.addEventListener('submit',function(e){e.preventDefault();var ok=true;['nom','telephone','ville','message'].forEach(function(n){var m=!v(n);f.elements[n].classList.toggle('bad',m);if(m)ok=false});$('q-err').hidden=ok;if(!ok)return;
 var t='Bonjour, demande de devis via le site AquaPro Express :\\n\\nNom : '+v('nom')+(v('societe')?' ('+v('societe')+')':'')+'\\nTéléphone : '+v('telephone')+'\\nVille : '+v('ville')+'\\nBesoin : '+v('besoin')+'\\nDélai : '+v('delai')+'\\n\\n'+v('message');
 $('ok-wa').href='https://wa.me/33749836782?text='+encodeURIComponent(t);b.disabled=true;b.textContent='Envoi en cours…';
-var fin=function(r){f.hidden=true;$('ok').hidden=false;$('ok-t').textContent=r?'C\\u2019est noté, je vous rappelle':'L\\u2019envoi n\\u2019a pas marché';$('ok-p').textContent=r?'Pour gagner du temps, vous pouvez m\\u2019envoyer une photo de la panne sur WhatsApp.':'Votre message est déjà rédigé : envoyez-le sur WhatsApp, ou appelez le 07 49 83 67 82.';$('ok-wa').textContent=r?'Envoyer une photo':'Envoyer sur WhatsApp';$('ok').scrollIntoView({block:'center'})};
+var fin=function(r){if(r&&window.apq)apq('devis');f.hidden=true;$('ok').hidden=false;$('ok-t').textContent=r?'C\\u2019est noté, je vous rappelle':'L\\u2019envoi n\\u2019a pas marché';$('ok-p').textContent=r?'Pour gagner du temps, vous pouvez m\\u2019envoyer une photo de la panne sur WhatsApp.':'Votre message est déjà rédigé : envoyez-le sur WhatsApp, ou appelez le 07 49 83 67 82.';$('ok-wa').textContent=r?'Envoyer une photo':'Envoyer sur WhatsApp';$('ok').scrollIntoView({block:'center'})};
 fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(new FormData(f)).toString()}).then(function(r){fin(r.ok)},function(){fin(false)})})})()</script>
 '''
 ld=ld_({**PRO,"description":ac['desc'],"areaServed":[{"@type":"City","name":n} for n in ac['villes']]+[{"@type":"AdministrativeArea","name":n} for n in ("Hauts-de-Seine","Seine-Saint-Denis","Val-de-Marne","Val-d'Oise")],"openingHoursSpecification":{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"00:00","closes":"23:59"},"hasOfferCatalog":{"@type":"OfferCatalog","name":"Services de plomberie","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":n,"areaServed":"Paris et Île-de-France"},"priceSpecification":{"@type":"PriceSpecification","minPrice":v,"priceCurrency":"EUR"}} for n,v in ac['prix']]}},{"@type":"WebSite","name":"AquaPro Express 24/7","url":U+"/","inLanguage":"fr","publisher":{"@id":U+"/#plombier"}},faqld(ac['faq']))
@@ -104,4 +104,5 @@ h=(S/'404-tmp/index.html').read_text(encoding='utf-8'); (S/'404.html').write_tex
 urls=['/']+[f"/{p['slug']}/" for p in P]+(['/conseils/'] if A else [])
 x=''.join(f'  <url><loc>{U}{u}</loc></url>\n' for u in urls)+''.join(f"  <url><loc>{U}/conseils/{a['slug']}/</loc><lastmod>{a['date']}</lastmod></url>\n" for a in A)
 (S/'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+x+'</urlset>\n',encoding='utf-8')
+(S/'suivi').mkdir(exist_ok=True); shutil.copy(C/'suivi.html',S/'suivi/index.html')  # page privée, hors plan du site
 print(len(P),'pages,',len(A),'articles')

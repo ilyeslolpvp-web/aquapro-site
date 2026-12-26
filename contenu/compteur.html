@@ -1,0 +1,6 @@
+<script>(function(){var ok=/^(www\.)?aquapro-express\.fr$/.test(location.hostname);try{if(localStorage.getItem('apq_moi'))ok=false}catch(e){}
+var r=document.referrer,h='';try{h=r?new URL(r).hostname:''}catch(e){}
+var s=!h?'direct':h.replace(/^www\./,'')===location.hostname.replace(/^www\./,'')?'interne':/(^|\.)google\./.test(h)?'google':/(^|\.)bing\.com$/.test(h)?'bing':/facebook|instagram|tiktok|snapchat|whatsapp|youtube|^t\.co$/.test(h)?'reseaux':'autre';
+window.apq=function(t){if(ok)try{fetch('/api/passage',{method:'POST',keepalive:true,body:JSON.stringify({t:t,s:s,p:location.pathname})}).catch(function(){})}catch(e){}};
+apq(s==='interne'?'page':'visite');
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a');if(!a)return;if(a.href.indexOf('tel:')===0)apq('appel');else if(a.href.indexOf('https://wa.me/')===0)apq('whatsapp')})})()</script>

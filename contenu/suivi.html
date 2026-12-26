@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Suivi | AquaPro</title><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer"><meta name="theme-color" content="#0A1F3A">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="/style.css">
+<style>
+body{background:var(--l)}main{max-width:760px;margin:0 auto;padding:28px 18px 60px}h1{font-size:32px}h2{font-size:20px;letter-spacing:-.012em;margin-bottom:14px}
+.s{color:var(--s);font-size:16px;margin-top:6px}.per{display:flex;gap:8px;margin:22px 0 14px}.per button{flex:1 1 auto;padding:0 6px;white-space:nowrap;min-height:46px;border:1px solid #9AA9BA;border-radius:8px;background:#fff;font-weight:600;font-size:16px;cursor:pointer}.per button[aria-pressed=true]{background:var(--n);color:#fff;border-color:var(--n)}
+.b{background:#fff;border-radius:12px;padding:20px;margin-top:12px}.k{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.k .b{margin:0}.k .b:last-child{grid-column:1/-1}.k b{display:block;font-size:38px;font-weight:800;line-height:1.1}.k span{color:var(--s);font-size:16px}
+.g{display:flex;align-items:flex-end;gap:2px;height:150px;border-bottom:1px solid var(--r)}.g button{flex:1;height:100%;min-width:0;padding:0;border:0;background:none;display:flex;align-items:flex-end;justify-content:center;cursor:pointer}.g i{display:block;width:100%;max-width:24px;background:#13335C;border-radius:4px 4px 0 0}.g button:hover i,.g button.on i{background:#2B8FD8}.ax{display:flex;justify-content:space-between;color:var(--s);font-size:14px;margin-top:6px}#d{font-weight:600;font-size:16px;margin-bottom:12px;min-height:1.6em}
+.l li{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-top:1px solid var(--r)}.l li:first-child{border:0}.l b{font-variant-numeric:tabular-nums}.l span{overflow-wrap:anywhere}
+</style></head><body><main>
+<h1>Mon site</h1><p class="s" id="m" role="status">Chargement…</p>
+<div id="c" hidden><div class="per" role="group" aria-label="Période"><button data-n="1">Aujourd'hui</button><button data-n="7">7 jours</button><button data-n="30">30 jours</button><button data-n="0">Tout</button></div>
+<div class="k" id="k"></div>
+<div class="b"><h2>Visites, 30 derniers jours</h2><p id="d" aria-live="polite"></p><div class="g" id="g"></div><div class="ax"><span id="a1"></span><span>Aujourd'hui</span></div></div>
+<div class="b"><h2>D'où ils viennent</h2><ul class="l" id="so"></ul></div>
+<div class="b"><h2>Pages les plus vues</h2><ul class="l" id="pa"></ul></div>
+<p class="s">Une visite = une arrivée sur le site. Quelqu'un qui revient compte une nouvelle fois. Les passages depuis cet appareil ne sont pas comptés.</p></div>
+</main><script>(function(){
+var $=function(i){return document.getElementById(i)},cle=location.hash.slice(1),J={},n=7;
+try{if(cle)localStorage.setItem('apq_cle',cle);else cle=localStorage.getItem('apq_cle')||''}catch(e){}
+if(location.hash&&history.replaceState)try{if(localStorage.getItem('apq_cle')===cle)history.replaceState(null,'',location.pathname)}catch(e){}
+if(!cle){$('m').textContent='Page privée.';return}
+var iso=function(i){return new Date(Date.now()-i*864e5).toLocaleDateString('sv-SE',{timeZone:'Europe/Paris'})},fr=function(d){return new Date(d+'T12:00:00Z').toLocaleDateString('fr-FR',{weekday:'long',day:'numeric',month:'long'})};
+var S={direct:'Lien direct, carte de visite, message',google:'Google',bing:'Bing',reseaux:'Réseaux sociaux',autre:'Autre site'};
+function li(id,o,nom){var u=$(id);u.textContent='';var L=Object.entries(o).sort(function(a,b){return b[1]-a[1]}).slice(0,12);if(!L.length)L=[['Rien pour le moment','']];L.forEach(function(e){var l=document.createElement('li'),a=document.createElement('span'),b=document.createElement('b');a.textContent=nom(e[0]);b.textContent=e[1];l.append(a,b);u.append(l)})}
+function vue(){var min=n?iso(n-1):'',t={visite:0,page:0,appel:0,whatsapp:0,devis:0},so={},pa={};
+Object.keys(J).forEach(function(j){if(j<min)return;var d=J[j];for(var x in t)t[x]+=d[x];for(var s in d.sources)so[s]=(so[s]||0)+d.sources[s];for(var p in d.pages)pa[p]=(pa[p]||0)+d.pages[p]});
+$('k').textContent='';[['Visites',t.visite],['Pages vues',t.visite+t.page],['Clics sur Appeler',t.appel],['Clics WhatsApp',t.whatsapp],['Demandes de devis',t.devis]].forEach(function(e){var b=document.createElement('div'),v=document.createElement('b'),s=document.createElement('span');b.className='b';v.textContent=e[1];s.textContent=e[0];b.append(v,s);$('k').append(b)});
+li('so',so,function(x){return S[x]||x});li('pa',pa,function(x){return x==='/'?'Accueil':x.replace(/^\/|\/$/g,'').replace(/^conseils\//,'Conseil : ').replace(/-/g,' ')});
+document.querySelectorAll('.per button').forEach(function(b){b.setAttribute('aria-pressed',+b.dataset.n===n)})}
+function graphe(){var L=[];for(var i=29;i>=0;i--){var j=iso(i);L.push([j,J[j]?J[j].visite:0])}var mx=Math.max.apply(0,L.map(function(e){return e[1]}))||1;
+$('a1').textContent=new Date(L[0][0]+'T12:00:00Z').toLocaleDateString('fr-FR',{day:'numeric',month:'short'});
+var dire=function(e,b){$('d').textContent=fr(e[0])+' : '+e[1]+(e[1]>1?' visites':' visite');document.querySelectorAll('.g .on').forEach(function(x){x.classList.remove('on')});b.classList.add('on')};
+L.forEach(function(e){var b=document.createElement('button'),i=document.createElement('i');i.style.height=e[1]?Math.max(3,e[1]/mx*100)+'%':'0';b.append(i);b.setAttribute('aria-label',fr(e[0])+' : '+e[1]);['mouseenter','focus','click'].forEach(function(v){b.addEventListener(v,function(){dire(e,b)})});$('g').append(b)});dire(L[29],$('g').lastChild)}
+document.querySelector('.per').addEventListener('click',function(e){if(e.target.dataset.n){n=+e.target.dataset.n;vue()}});
+fetch('/api/suivi',{headers:{'x-cle':cle},cache:'no-store'}).then(function(r){if(r.status===401){try{localStorage.removeItem('apq_cle')}catch(e){}$('m').textContent='Page privée. Le lien n\u2019est pas le bon.';return}if(!r.ok)throw 0;return r.json().then(function(o){J=o.jours;try{localStorage.setItem('apq_moi','1')}catch(e){}var p=Object.keys(J).sort()[0];$('m').textContent=p?'Depuis le '+fr(p):'Le compteur vient de démarrer.';$('c').hidden=false;vue();graphe()})}).catch(function(){$('m').textContent='Les chiffres ne se chargent pas. Réessayez dans un instant.'})
+})()</script></body></html>
