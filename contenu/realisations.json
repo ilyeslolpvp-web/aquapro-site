@@ -1,0 +1,14 @@
+[
+ {"titre": "Fuite trouvée derrière un mur carrelé", "texte": "Un WC tout carrelé, une fuite cachée derrière. J'ai ouvert à un seul endroit, juste devant le raccord en T qui fuyait.",
+  "pages": ["recherche-de-fuite", "degat-des-eaux-paris"],
+  "photos": [["fuite-wc-1", "Le WC", "WC suspendu devant un mur en carrelage noir"], ["fuite-wc-2", "L'ouverture", "Ouverture dans le carrelage noir, avec les tuyaux visibles derrière"], ["fuite-wc-3", "La fuite sur le T", "Raccord en T sur un tuyau multicouche, avec un mince filet d'eau qui jaillit"]]},
+ {"titre": "Évacuation d'évier refaite à neuf", "texte": "L'ancienne évacuation était en cuivre. Je l'ai remplacée par du PVC, avec un siphon neuf.",
+  "pages": ["debouchage-canalisation-paris", "robinetterie-paris"],
+  "photos": [["evier-1", "Avant", "Ancienne évacuation d'évier en cuivre, verdie et tachée"], ["evier-2", "Après", "Évacuation d'évier neuve en PVC gris avec siphon blanc"]]},
+ {"titre": "Colonne d'évacuation remplacée sur 2 étages", "texte": "La colonne commune d'un immeuble, remplacée sur deux étages et raccordée à la partie conservée.",
+  "pages": ["plombier-syndic-copropriete"],
+  "photos": [["colonne-1", "Dans la salle d'eau", "Colonne d'évacuation neuve de couleur ocre, raccordée à l'ancienne, à côté d'un lavabo"], ["colonne-2", "Sur toute la hauteur", "Colonne d'évacuation ocre du sol au plafond, près d'une fenêtre"], ["colonne-3", "Le passage du plafond", "Colonne d'évacuation ocre avec son embranchement sous le plafond"]]},
+ {"titre": "Colonne d'eau : de l'acier au cuivre", "texte": "En cave, j'ai remplacé une partie de la vieille alimentation en acier par du cuivre soudé, avec une vanne neuve. Le reste de la colonne passera aussi en cuivre.",
+  "pages": ["tuyauterie-cuivre-plomb-paris", "plombier-syndic-copropriete"],
+  "photos": [["cave-1", "Avant, en acier", "Vieux tuyau en acier avec une vanne rouge, dans une cave en pierre"], ["cave-2", "Après, en cuivre", "Tuyau en cuivre soudé avec une vanne neuve, raccordé à l'acier, dans une cave en pierre"]]}
+]
