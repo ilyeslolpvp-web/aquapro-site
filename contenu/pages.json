@@ -579,6 +579,90 @@
   ]
  },
  {
+  "slug": "plombier-syndic-copropriete",
+  "nav": "Syndics et copropriétés",
+  "service": "Plomberie pour syndics, gestionnaires et bailleurs",
+  "area": [
+   "Paris",
+   "Hauts-de-Seine",
+   "Seine-Saint-Denis",
+   "Val-de-Marne",
+   "Val-d'Oise"
+  ],
+  "title": "Plombier syndic et copropriété Paris, 93, 95 | AquaPro",
+  "desc": "Plombier pour syndics, gestionnaires et bailleurs à Paris et en Île-de-France : fuite, colonne, débouchage, compte rendu avec photos. 07 49 83 67 82.",
+  "h1": "Plombier pour syndics et copropriétés",
+  "lead": "Une fuite en cave, une colonne qui suinte, un locataire sans eau : un seul interlocuteur, un prix annoncé avant, et un compte rendu que vous pouvez transmettre.",
+  "cards_h": "Ce que je fais pour les gestionnaires",
+  "cards": [
+   [
+    "Recherche de fuite",
+    "Entre deux logements, en gaine ou en cave, avec l'origine écrite noir sur blanc."
+   ],
+   [
+    "Réparation sur colonne",
+    "Fonte, acier, cuivre ou plomb, selon l'état et l'accès."
+   ],
+   [
+    "Débouchage",
+    "WC, éviers et évacuations bouchées dans les logements et les communs."
+   ],
+   [
+    "Remise en état entre deux locataires",
+    "Robinets, WC, chasses d'eau, joints et raccordements."
+   ]
+  ],
+  "txt_h": "Un compte rendu clair après chaque visite",
+  "txt": "<p>Après une intervention, vous avez besoin de savoir vite trois choses : d'où vient le problème, ce qui a été fait, et ce qui reste à prévoir. Sur demande, je vous envoie donc un compte rendu avec :</p><ul><li>l'adresse, l'étage, la date et le nom de l'occupant ;</li><li>des photos avant et après ;</li><li>la cause constatée et le tuyau concerné ;</li><li>la réparation faite, et les travaux que je conseille, du plus urgent au moins urgent.</li></ul><p>Il peut servir au conseil syndical, au bailleur ou à l'assurance.</p>",
+  "prices": [
+   [
+    "Réparation de fuite simple",
+    "89"
+   ],
+   [
+    "Débouchage WC",
+    "89"
+   ],
+   [
+    "Recherche de fuite",
+    "149"
+   ],
+   [
+    "Remplacement groupe de sécurité",
+    "119"
+   ]
+  ],
+  "faq": [
+   [
+    "Comment vous envoyer une intervention ?",
+    "Par téléphone pour une urgence, par e-mail ou WhatsApp pour le reste. Donnez-moi l'adresse, l'étage, le contact sur place et le code d'accès."
+   ],
+   [
+    "Faites-vous un devis avant les travaux ?",
+    "Oui, gratuit et détaillé. Je commence après votre accord écrit."
+   ],
+   [
+    "À quel nom est la facture ?",
+    "Au nom de la copropriété, du bailleur ou de l'occupant, selon ce que vous me demandez, avec la référence de votre dossier."
+   ],
+   [
+    "Peut-on commencer par un essai ?",
+    "Oui. Confiez-moi une petite intervention, comme une recherche de fuite, et jugez sur le travail et le compte rendu."
+   ]
+  ],
+  "grp": "service",
+  "plus": [
+   [
+    "Les immeubles anciens, mon terrain habituel",
+    "<p>À Paris et en petite couronne, une même colonne mélange souvent la fonte, l'acier, le plomb et le cuivre. Les réparations s'ajoutent au fil des années, et les points bas, en cave, sont souvent les premiers à s'abîmer.</p><p>Je regarde donc l'ensemble du parcours, pas seulement l'endroit qui goutte. Si une réparation tient, je répare. Si elle ne ferait que déplacer la fuite, je vous le dis. Pour en savoir plus, voyez la page <a href=\"/tuyauterie-cuivre-plomb-paris/\">tuyaux en plomb, cuivre et acier</a>.</p>"
+   ],
+   [
+    "Partie commune ou partie privée ?",
+    "<p>C'est la question qui bloque le plus de dossiers. En général, la colonne est commune, et ce qui part de la colonne vers le logement est privé. Le règlement de copropriété a le dernier mot. Mon compte rendu indique précisément où se trouve la fuite, pour que vous puissiez trancher.</p><p>S'il faut couper l'eau d'une colonne, je vous préviens avant, pour que les occupants soient informés.</p>"
+   ]
+  ]
+ },
+ {
   "slug": "tarif-plombier-paris",
   "nav": "Tarifs plombier Paris",
   "service": "Plomberie",

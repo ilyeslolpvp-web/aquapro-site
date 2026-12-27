@@ -35,3 +35,7 @@ footer{background:#06152A;color:#B7C5D4;padding-block:44px;font-size:15.500px}fo
 @media(max-width:960px){.pg .g{grid-template-columns:1fr 1fr}.me.nop .w,.duo2{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:640px){.cards,.pg .g{grid-template-columns:minmax(0,1fr)}.hero.in picture{display:none}.hero.in .w{padding-block:34px 42px}.hero.in h1{font-size:35px}.txt h2:not(:first-child){margin-top:48px}.call2{padding:24px 20px}}
 @media(min-width:641px) and (max-width:1200px){.hero picture:after{background:linear-gradient(90deg,rgba(7,22,43,.94) 0,rgba(7,22,43,.88) 58%,rgba(7,22,43,.3) 88%,rgba(7,22,43,.12))}}
+.tw{overflow-x:auto;margin:20px 0}.tw table{width:100%;min-width:460px;border-collapse:collapse;font-size:16.500px;line-height:1.45}.tw th,.tw td{text-align:left;vertical-align:top;padding:12px 16px 12px 0;border-bottom:1px solid var(--r)}.tw th{border-bottom:2px solid var(--n)}.tw td:first-child{font-weight:600}
+.th{font-size:28px;margin:64px 0 18px}.th:first-child{margin-top:0}
+.av{background:var(--l)}.av ul{display:grid;grid-template-columns:1fr 1fr;gap:36px 72px}.av li{display:flex;flex-direction:column;gap:12px}.av blockquote{margin:0;font-size:21px;line-height:1.45;font-weight:600}.av li p{color:var(--s)}.av .end{margin-top:44px}
+@media(max-width:640px){.av ul{grid-template-columns:minmax(0,1fr);gap:28px}.av blockquote{font-size:19px}.th{font-size:24px;margin-top:48px}}
