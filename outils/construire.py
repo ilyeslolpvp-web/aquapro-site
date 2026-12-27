@@ -19,7 +19,7 @@ tel=lambda t='07 49 83 67 82',c='tel':f'<a class="{c}" href="tel:+33749836782">{
 WA='https://wa.me/33749836782?text=Bonjour%2C%20j%27ai%20besoin%20d%27un%20plombier.'
 FAITS=f'<ul class="facts"><li>{CK}Déplacement inclus</li><li>{CK}24h/24, 7j/7</li><li>{CK}-10&nbsp;% la première fois</li></ul>'
 IMG='<picture><source media="(max-width:640px)" srcset="/img/plombier-paris-cuivre-mobile.webp"><img src="/img/plombier-paris-cuivre.webp" width="2000" height="1125" alt="Tuyaux en cuivre soudés et vanne à levier sur un mur bleu" fetchpriority="high"></picture>'
-PRO={"@type":"Plumber","@id":U+"/#plombier","name":"AquaPro Express 24/7","url":U+"/","logo":U+"/favicon.svg","image":U+"/img/partage.jpg","telephone":"+33749836782","email":"aquapro.express@gmail.com","priceRange":"69 € - 249 €","currenciesAccepted":"EUR","founder":{"@type":"Person","name":"Ilyes Boughanemi","jobTitle":"Plombier"},"address":{"@type":"PostalAddress","streetAddress":"71 rue de Paris","addressLocality":"Pierrefitte-sur-Seine","postalCode":"93380","addressRegion":"Île-de-France","addressCountry":"FR"}}
+PRO={"@type":"Plumber","@id":U+"/#plombier","name":"AquaPro Express 24/7","url":U+"/","logo":U+"/icon-512.png","image":U+"/img/partage.jpg","telephone":"+33749836782","email":"aquapro.express@gmail.com","priceRange":"69 € - 249 €","currenciesAccepted":"EUR","founder":{"@type":"Person","name":"Ilyes Boughanemi","jobTitle":"Plombier"},"address":{"@type":"PostalAddress","streetAddress":"71 rue de Paris","addressLocality":"Pierrefitte-sur-Seine","postalCode":"93380","addressRegion":"Île-de-France","addressCountry":"FR"}}
 def ld_(*n): return json.dumps({"@context":"https://schema.org","@graph":list(n)},ensure_ascii=False).replace('</','<\\/')
 def fil(*e): return {"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":i,"name":n,"item":U+u} for i,(n,u) in enumerate((('Accueil','/'),)+e,1)]}
 def faqld(f): return {"@type":"FAQPage","mainEntity":[{"@type":"Question","name":nu(q),"acceptedAnswer":{"@type":"Answer","text":nu(r)}} for q,r in f]}
@@ -37,7 +37,11 @@ def page(chemin,titre,desc,ld,corps,js='',robots=''):
 <title>{t}</title>
 <meta name="description" content="{ds}">{robots}
 <link rel="canonical" href="{url}">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/icon-192.png" type="image/png" sizes="192x192">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
 <meta property="og:site_name" content="AquaPro Express 24/7"><meta property="og:title" content="{t}"><meta property="og:description" content="{ds}"><meta property="og:url" content="{url}"><meta property="og:type" content="website"><meta property="og:locale" content="fr_FR"><meta property="og:image" content="{U}/img/partage.jpg"><meta name="twitter:card" content="summary_large_image">
 <meta name="google-site-verification" content="gIo6vLSyLF3xmL3rJkcDPfZC8tDGGzKaDA3JcBPVAKw">
 <meta name="theme-color" content="#0A1F3A">
