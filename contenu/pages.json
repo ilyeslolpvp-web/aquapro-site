@@ -211,13 +211,17 @@
    [
     "Faut-il casser pour déboucher ?",
     "Non, dans la grande majorité des cas. Si le tuyau est cassé ou écrasé, je vous l'explique et vous décidez de la suite sur devis."
+   ],
+   [
+    "Faites-vous le débouchage haute pression avec un camion ?",
+    "Oui, avec une société partenaire équipée d'un camion. C'est utile pour les gros bouchons, les canalisations longues et les colonnes. Le prix est sur devis, et vous gardez un seul contact : moi."
    ]
   ],
   "grp": "service",
   "plus": [
    [
     "Ma méthode pour déboucher",
-    "<p>Je commence par la solution la plus simple, et je ne monte en puissance que si c'est nécessaire :</p><ol><li><b>Démonter et nettoyer le siphon</b> de l'évier ou du lavabo. Beaucoup de bouchons s'arrêtent là.</li><li><b>La pompe ou la ventouse professionnelle</b>, plus puissante qu'un modèle du commerce.</li><li><b>Le furet</b>, un câble qui tourne dans le tuyau pour percer et ramener le bouchon.</li></ol><p>À la fin, je fais couler beaucoup d'eau pour vérifier que l'évacuation est libre, et pas juste percée d'un petit trou qui se rebouchera dans une semaine.</p>"
+    "<p>Je commence par la solution la plus simple, et je ne monte en puissance que si c'est nécessaire :</p><ol><li><b>Démonter et nettoyer le siphon</b> de l'évier ou du lavabo. Beaucoup de bouchons s'arrêtent là.</li><li><b>La pompe ou la ventouse professionnelle</b>, plus puissante qu'un modèle du commerce.</li><li><b>Le furet</b>, un câble qui tourne dans le tuyau pour percer et ramener le bouchon.</li><li><b>Le camion haute pression</b>, quand le furet ne suffit pas. L'eau sous pression décolle la graisse et les dépôts dans le tuyau. Je le fais venir avec une société partenaire, et c'est moi qui vous fais le devis et la facture.</li></ol><p>À la fin, je fais couler beaucoup d'eau pour vérifier que l'évacuation est libre, et pas juste percée d'un petit trou qui se rebouchera dans une semaine.</p>"
    ],
    [
     "Évier, douche ou WC : pas le même bouchon",
@@ -605,7 +609,7 @@
    ],
    [
     "Débouchage",
-    "WC, éviers et évacuations bouchées dans les logements et les communs."
+    "WC, éviers et évacuations bouchées dans les logements et les communs. Camion haute pression si besoin, avec une société partenaire."
    ],
    [
     "Remise en état entre deux locataires",
@@ -792,7 +796,7 @@
    ]
   ],
   "txt_h": "Un plombier du quartier, pas une plateforme",
-  "txt": "<p>Quand vous appelez le 07 49 83 67 82, c'est moi qui réponds et c'est moi qui me déplace. Je m'appelle Ilyes. Il n'y a pas de standard ni de sous-traitant.</p><p>Pierrefitte-sur-Seine fait partie de la commune de Saint-Denis depuis 2025, mais le code postal reste le 93380. Je couvre toute la ville, en pavillon comme en appartement, ainsi que les villes voisines : Stains, Villetaneuse, Montmagny, Sarcelles et Saint-Denis.</p>",
+  "txt": "<p>Quand vous appelez le 07 49 83 67 82, c'est moi qui réponds et c'est moi qui me déplace. Je m'appelle Ilyes. Il n'y a pas de standard ni de plateforme.</p><p>Pierrefitte-sur-Seine fait partie de la commune de Saint-Denis depuis 2025, mais le code postal reste le 93380. Je couvre toute la ville, en pavillon comme en appartement, ainsi que les villes voisines : Stains, Villetaneuse, Montmagny, Sarcelles et Saint-Denis.</p>",
   "prices": [
    [
     "Débouchage WC",
