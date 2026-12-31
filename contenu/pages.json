@@ -111,7 +111,7 @@
    ],
    [
     "Ça peut attendre : ça goutte",
-    "Mettez un seau. En journée et en semaine, vous évitez la majoration."
+    "Mettez un seau. Sur rendez-vous en semaine, il n'y a pas de supplément."
    ]
   ],
   "txt_h": "Les bons gestes avant mon arrivée",
@@ -137,7 +137,7 @@
   "faq": [
    [
     "Combien coûte un plombier la nuit ?",
-    "Entre minuit et 7&nbsp;h, le prix est majoré de 50&nbsp;%. Le week-end et les jours fériés, c'est 15&nbsp;%. Le soir en semaine, il n'y a pas de majoration."
+    "Entre minuit et 7&nbsp;h, le prix est majoré de 50&nbsp;%. Le week-end et les jours fériés, c'est 15&nbsp;%. En semaine, une urgence coûte 30&nbsp;€ de plus. Sur rendez-vous, il n'y a pas de supplément, même le soir."
    ],
    [
     "En combien de temps arrivez-vous ?",
@@ -150,6 +150,10 @@
   ],
   "grp": "service",
   "plus": [
+   [
+    "Urgence ou rendez-vous : la différence",
+    "<ul><li><b>Rendez-vous :</b> on fixe ensemble un créneau dans mon planning. En semaine, vous payez le prix normal, même le soir.</li><li><b>Urgence :</b> vous voulez que je vienne tout de suite. Je vous donne une heure d'arrivée au téléphone. En semaine, c'est 30&nbsp;€ de plus.</li></ul><p>Exemple : un WC bouché commence à 89&nbsp;€ sur rendez-vous, et à 119&nbsp;€ en urgence un mardi après-midi. De minuit à 7&nbsp;h, c'est +50&nbsp;%.</p>"
+   ],
    [
     "Ce que je répare en urgence",
     "<p>De nuit comme de jour, le but est le même : arrêter l'eau, vous rendre un logement utilisable, et ne pas vous vendre des travaux inutiles à 3 heures du matin.</p><ul><li><a href=\"/recherche-de-fuite/\">Fuite d'eau</a> sur un tuyau, un raccord ou un robinet d'arrêt ;</li><li><a href=\"/debouchage-canalisation-paris/\">WC ou canalisation bouchés</a> qui débordent ;</li><li><a href=\"/chauffe-eau-paris/\">Chauffe-eau</a> qui fuit ou ne chauffe plus ;</li><li><a href=\"/degat-des-eaux-paris/\">Dégât des eaux</a> venant de chez vous ou du voisin.</li></ul><p>Si une pièce manque la nuit, je mets l'installation en sécurité, puis je reviens finir en journée. Vous le savez avant que je commence.</p>"
@@ -225,7 +229,7 @@
   "plus": [
    [
     "Prix d'un débouchage de WC à Paris, selon l'heure",
-    "<ul><li><b>En semaine, jour ou soir :</b> à partir de 89&nbsp;€.</li><li><b>Le week-end ou un jour férié :</b> à partir de 89&nbsp;€ + 15&nbsp;%, soit environ 102&nbsp;€.</li><li><b>De minuit à 7&nbsp;h :</b> à partir de 89&nbsp;€ + 50&nbsp;%, soit environ 134&nbsp;€.</li></ul><p>Le déplacement et la main-d'œuvre sont compris, avec le même prix dans les 20 arrondissements. Pour un évier, un lavabo ou une douche, ça commence à 79&nbsp;€. Si le bouchon demande un camion haute pression, le prix est sur devis.</p><p>Au téléphone, dites-moi trois choses : quel appareil est bouché, si l'eau remonte ailleurs, et si vous avez versé un produit. Je saurai quoi apporter. Vous pouvez aussi essayer d'abord <a href=\"/conseils/wc-bouche-solutions/\">ces solutions pour déboucher un WC</a>.</p>"
+    "<ul><li><b>En semaine, sur rendez-vous :</b> à partir de 89&nbsp;€.</li><li><b>En semaine, en urgence :</b> à partir de 89&nbsp;€ + 30&nbsp;€, soit 119&nbsp;€.</li><li><b>Le week-end ou un jour férié :</b> à partir de 89&nbsp;€ + 15&nbsp;%, soit environ 102&nbsp;€.</li><li><b>De minuit à 7&nbsp;h :</b> à partir de 89&nbsp;€ + 50&nbsp;%, soit environ 134&nbsp;€.</li></ul><p>Le déplacement et la main-d'œuvre sont compris, avec le même prix dans les 20 arrondissements. Pour un évier, un lavabo ou une douche, ça commence à 79&nbsp;€. Si le bouchon demande un camion haute pression, le prix est sur devis.</p><p>Au téléphone, dites-moi trois choses : quel appareil est bouché, si l'eau remonte ailleurs, et si vous avez versé un produit. Je saurai quoi apporter. Vous pouvez aussi essayer d'abord <a href=\"/conseils/wc-bouche-solutions/\">ces solutions pour déboucher un WC</a>.</p>"
    ],
    [
     "Ma méthode pour déboucher",
@@ -698,7 +702,7 @@
    ],
    [
     "L'heure",
-    "Week-end et jours fériés +15&nbsp;%, nuit de minuit à 7&nbsp;h +50&nbsp;%."
+    "Urgence en semaine +30&nbsp;€. Week-end et jours fériés +15&nbsp;%, nuit de minuit à 7&nbsp;h +50&nbsp;%."
    ],
    [
     "La zone",
@@ -771,7 +775,7 @@
    ],
    [
     "Exemples de prix, majoration comprise",
-    "<ul><li><b>Évier bouché un mardi soir :</b> à partir de 79&nbsp;€. Pas de majoration le soir en semaine.</li><li><b>WC bouché un dimanche :</b> à partir de 89&nbsp;€ + 15&nbsp;%, soit environ 102&nbsp;€.</li><li><b>Fuite simple à 2 h du matin :</b> à partir de 89&nbsp;€ + 50&nbsp;%, soit environ 134&nbsp;€.</li></ul><p>Avec les -10&nbsp;% de la première intervention, ces prix baissent encore. Les pièces s'ajoutent, et elles sont écrites sur le devis.</p>"
+    "<ul><li><b>Évier bouché, rendez-vous un mardi soir :</b> à partir de 79&nbsp;€, sans supplément.</li><li><b>WC bouché un mardi, je viens tout de suite :</b> à partir de 89&nbsp;€ + 30&nbsp;€, soit 119&nbsp;€.</li><li><b>WC bouché un dimanche :</b> à partir de 89&nbsp;€ + 15&nbsp;%, soit environ 102&nbsp;€.</li><li><b>Fuite simple à 2 h du matin :</b> à partir de 89&nbsp;€ + 50&nbsp;%, soit environ 134&nbsp;€.</li></ul><p>Avec les -10&nbsp;% de la première intervention, ces prix baissent encore. Les pièces s'ajoutent, et elles sont écrites sur le devis.</p>"
    ],
    [
     "Comment payer moins cher un plombier",
