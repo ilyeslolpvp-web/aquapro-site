@@ -70,6 +70,10 @@
   "grp": "service",
   "plus": [
    [
+    "Vous voyez d'où ça coule ? C'est moins cher",
+    "<p>Une recherche de fuite sert quand on ne sait pas d'où vient l'eau. Si vous voyez l'endroit, vous n'en avez pas besoin.</p><ul><li><b>Vous voyez la fuite :</b> siphon qui goutte, raccord mouillé sous l'évier, robinet d'arrêt qui suinte. C'est une réparation simple, à partir de 89&nbsp;€.</li><li><b>Vous voyez seulement la trace :</b> tache au plafond, mur humide, compteur qui tourne. C'est une recherche de fuite, à partir de 149&nbsp;€, et la réparation est chiffrée à part.</li></ul><p>Vous hésitez ? Essuyez bien, posez du papier sec sous le raccord et regardez s'il se mouille. Puis envoyez-moi une photo sur WhatsApp. Si c'est un robinet ou un mitigeur, voyez la page <a href=\"/robinetterie-paris/\">robinets et raccordements</a>.</p>"
+   ],
+   [
     "Comment je cherche une fuite",
     "<p>Je commence toujours par le compteur : il dit s'il y a vraiment une fuite, et si elle est petite ou grosse. Ensuite, je ferme les arrivées une par une, WC, chauffe-eau, cuisine, salle de bain, pour savoir quelle partie de l'installation perd de l'eau.</p><p>Puis je regarde ce qui se voit : raccords, joints de douche, siphons, évacuations, dessous de baignoire. Une fuite d'<b>arrivée d'eau</b> coule tout le temps. Une fuite d'<b>évacuation</b> n'apparaît que lorsqu'on utilise la douche ou l'évier. C'est souvent ce détail qui donne la réponse.</p><p>Je n'ouvre un mur ou un coffrage que si les autres vérifications ne suffisent pas, et seulement avec votre accord.</p>"
    ],
@@ -219,6 +223,10 @@
   ],
   "grp": "service",
   "plus": [
+   [
+    "Prix d'un débouchage de WC à Paris, selon l'heure",
+    "<ul><li><b>En semaine, jour ou soir :</b> à partir de 89&nbsp;€.</li><li><b>Le week-end ou un jour férié :</b> à partir de 89&nbsp;€ + 15&nbsp;%, soit environ 102&nbsp;€.</li><li><b>De minuit à 7&nbsp;h :</b> à partir de 89&nbsp;€ + 25&nbsp;%, soit environ 111&nbsp;€.</li></ul><p>Le déplacement et la main-d'œuvre sont compris, avec le même prix dans les 20 arrondissements. Pour un évier, un lavabo ou une douche, ça commence à 79&nbsp;€. Si le bouchon demande un camion haute pression, le prix est sur devis.</p><p>Au téléphone, dites-moi trois choses : quel appareil est bouché, si l'eau remonte ailleurs, et si vous avez versé un produit. Je saurai quoi apporter. Vous pouvez aussi essayer d'abord <a href=\"/conseils/wc-bouche-solutions/\">ces solutions pour déboucher un WC</a>.</p>"
+   ],
    [
     "Ma méthode pour déboucher",
     "<p>Je commence par la solution la plus simple, et je ne monte en puissance que si c'est nécessaire :</p><ol><li><b>Démonter et nettoyer le siphon</b> de l'évier ou du lavabo. Beaucoup de bouchons s'arrêtent là.</li><li><b>La pompe ou la ventouse professionnelle</b>, plus puissante qu'un modèle du commerce.</li><li><b>Le furet</b>, un câble qui tourne dans le tuyau pour percer et ramener le bouchon.</li><li><b>Le camion haute pression</b>, quand le furet ne suffit pas. L'eau sous pression décolle la graisse et les dépôts dans le tuyau. Je le fais venir avec une société partenaire, et c'est moi qui vous fais le devis et la facture.</li></ol><p>À la fin, je fais couler beaucoup d'eau pour vérifier que l'évacuation est libre, et pas juste percée d'un petit trou qui se rebouchera dans une semaine.</p>"
@@ -991,14 +999,14 @@
  },
  {
   "slug": "plombier-paris",
-  "nav": "Plombier Paris",
+  "nav": "Immeubles anciens à Paris",
   "service": "Plomberie",
   "area": "Paris",
-  "title": "Plombier Paris, immeubles anciens et urgences | AquaPro Express",
-  "desc": "Plombier à Paris, tous arrondissements. Habitué aux vieux immeubles : plomb, cuivre, acier, endroits étroits. 24h/24, prix annoncé avant. 07 49 83 67 82.",
-  "h1": "Plombier à Paris, habitué aux immeubles anciens",
+  "title": "Plomberie en immeuble ancien à Paris | AquaPro Express",
+  "desc": "Appartement ancien à Paris : tuyau en plomb, gaine étroite, colonne, robinet d'arrêt introuvable. Un plombier habitué, prix annoncé avant. 07 49 83 67 82.",
+  "h1": "Plomberie dans un immeuble ancien à Paris",
   "lead": "Tuyaux en plomb, cuivre encastré, gaine étroite, WC mal placé : les vieux immeubles parisiens demandent de l'habitude. J'interviens dans tous les arrondissements, 24h/24.",
-  "cards_h": "Ce que je fais à Paris",
+  "cards_h": "Ce que je fais dans l'ancien",
   "cards": [
    [
     "Anciennes conduites en plomb",
@@ -1058,8 +1066,8 @@
     "<p>Un appartement parisien, ce n'est pas une maison neuve. Le robinet d'arrêt est parfois sur le palier ou à la cave, l'évacuation passe chez le voisin, et la salle de bain a été ajoutée là où il restait de la place.</p><p>Avant de venir, je vous demande donc l'étage, s'il y a un ascenseur, le code et où se trouve l'arrivée d'eau. S'il faut couper la colonne de l'immeuble, il faut prévenir le gardien ou le syndic : je vous explique quoi leur dire.</p>"
    ],
    [
-    "Mes services dans tout Paris",
-    "<p>Du 1er au 20e arrondissement : <a href=\"/plombier-urgence-paris/\">urgence de jour et de nuit</a>, <a href=\"/recherche-de-fuite/\">recherche de fuite</a>, <a href=\"/debouchage-canalisation-paris/\">débouchage</a>, <a href=\"/chauffe-eau-paris/\">chauffe-eau</a>, <a href=\"/wc-chasse-d-eau-paris/\">WC</a>, <a href=\"/tuyauterie-cuivre-plomb-paris/\">tuyaux en plomb et en cuivre</a>.</p><p>Je viens de Pierrefitte, au nord de Paris. L'heure de passage dépend de la circulation : je vous la donne honnêtement au téléphone, sans promettre dix minutes à tout le monde. Les prix sont les mêmes dans tous les arrondissements, et vous les trouvez sur la page <a href=\"/tarif-plombier-paris/\">tarifs</a>.</p>"
+    "Une panne plus courante ?",
+    "<p>Pour un dépannage classique, tous mes services et mes prix sont sur la page <a href=\"/\">plombier à Paris et Pierrefitte</a>. Vous pouvez aussi aller droit au but : <a href=\"/plombier-urgence-paris/\">urgence de jour et de nuit</a>, <a href=\"/recherche-de-fuite/\">recherche de fuite</a>, <a href=\"/debouchage-canalisation-paris/\">débouchage</a>, <a href=\"/chauffe-eau-paris/\">chauffe-eau</a>, <a href=\"/wc-chasse-d-eau-paris/\">WC</a>, <a href=\"/tuyauterie-cuivre-plomb-paris/\">tuyaux en plomb et en cuivre</a>.</p><p>Je viens de Pierrefitte, au nord de Paris. L'heure de passage dépend de la circulation : je vous la donne honnêtement au téléphone, sans promettre dix minutes à tout le monde. Les prix sont les mêmes dans tous les arrondissements, et vous les trouvez sur la page <a href=\"/tarif-plombier-paris/\">tarifs</a>.</p>"
    ]
   ]
  },
