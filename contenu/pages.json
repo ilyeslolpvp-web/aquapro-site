@@ -766,6 +766,10 @@
   "grp": "service",
   "plus": [
    [
+    "Taux horaire : 50 € TTC de l'heure",
+    "<ul><li><b>Main-d'œuvre :</b> 50&nbsp;€ TTC de l'heure.</li><li><b>Décompte du temps :</b> à l'heure entière. Toute heure commencée est due, même si je finis avant.</li><li><b>Prix de départ affichés sur cette page :</b> la main-d'œuvre et le déplacement sont déjà compris dedans.</li></ul><p>Dans tous les cas, le prix exact est écrit sur le devis, avant que je commence.</p>"
+   ],
+   [
     "Exemples de prix, majoration comprise",
     "<ul><li><b>Évier bouché un mardi soir :</b> à partir de 79&nbsp;€. Pas de majoration le soir en semaine.</li><li><b>WC bouché un dimanche :</b> à partir de 89&nbsp;€ + 15&nbsp;%, soit environ 102&nbsp;€.</li><li><b>Fuite simple à 2 h du matin :</b> à partir de 89&nbsp;€ + 25&nbsp;%, soit environ 111&nbsp;€.</li></ul><p>Avec les -10&nbsp;% de la première intervention, ces prix baissent encore. Les pièces s'ajoutent, et elles sont écrites sur le devis.</p>"
    ],
