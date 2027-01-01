@@ -1,0 +1,3 @@
+# L adresse d essai ne doit pas apparaitre dans Google (le vrai domaine n est pas concerne).
+https://:projet.:compte.workers.dev/*
+  X-Robots-Tag: noindex
