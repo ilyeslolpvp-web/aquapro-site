@@ -1,0 +1,1 @@
+CREATE TABLE passages (jour TEXT NOT NULL, type TEXT NOT NULL, source TEXT NOT NULL, page TEXT NOT NULL, n INTEGER NOT NULL DEFAULT 0, PRIMARY KEY (jour, type, source, page)) WITHOUT ROWID;
